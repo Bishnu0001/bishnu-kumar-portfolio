@@ -12,8 +12,8 @@
     <div class="hero-copy">
       <p class="eyebrow">Hello, I’m</p>
       <h1>Bishnu Kumar<span aria-hidden="true">.</span></h1>
-      <p class="role">Aspiring Data Scientist</p>
-      <p class="intro">MCA student at BIT Mesra building Python projects in predictive modeling, computer vision, and explainable AI.</p>
+      <p class="role">Aspiring Data Analyst</p>
+      <p class="intro">MCA student at BIT Mesra interested in using SQL, Python, and Power BI to explore data, track KPIs, and build interactive dashboards.</p>
       <div class="actions">
         <a class="button primary" href="#projects">Explore projects</a>
         <a class="button" href="./app/static/resume.pdf" target="_blank" rel="noopener">View résumé</a>
@@ -28,15 +28,15 @@
       </div>
       <figure class="notebook">
         <figcaption>profile.py</figcaption>
-        <pre><code>focus = <span>"Data science"</span>
-tools = [<span>"Python"</span>, <span>"SQL"</span>]</code></pre>
+        <pre><code>focus = <span>"Data analytics"</span>
+tools = [<span>"SQL"</span>, <span>"Python"</span>, <span>"Power BI"</span>]</code></pre>
       </figure>
     </div>
   </header>
 
   <dl class="highlights" aria-label="Portfolio highlights">
-    <div><dt>Defect prediction accuracy</dt><dd>85%<span>+</span></dd></div>
-    <div><dt>Students served by attendance app</dt><dd>200<span>+</span></dd></div>
+    <div><dt>Restaurant orders analyzed</dt><dd>200,000</dd></div>
+    <div><dt>Synthetic emergency visits analyzed</dt><dd>46,228</dd></div>
     <div><dt>BIT Mesra college hackathon</dt><dd>1st <span>place</span></dd></div>
   </dl>
 
@@ -44,13 +44,13 @@ tools = [<span>"Python"</span>, <span>"SQL"</span>]</code></pre>
     <div class="section-heading reveal"><h2>About me</h2></div>
     <div class="about-layout">
       <div class="about-copy reveal">
-        <p>I’m pursuing an MCA at Birla Institute of Technology, Mesra, where I also completed my BCA. I enjoy working through the full modeling process, from preparing datasets to explaining why a model made a prediction.</p>
-        <p>I’ve researched software defect prediction and deployed applications for attendance automation and credit risk. I also served as an executive member of the campus Google Developer Student Club.</p>
+        <p>I’m pursuing an MCA at Birla Institute of Technology, Mesra, where I also completed my BCA. I’m interested in data analytics because I enjoy preparing data, checking results against the source, and turning the findings into dashboards people can explore.</p>
+        <p>My recent projects examine hospital wait times and inpatient activity, as well as restaurant order trends and delivery performance. My research internship also gave me experience preparing data and interpreting predictive models.</p>
       </div>
       <dl class="card profile-details reveal">
         <div><dt>Based in</dt><dd>Ranchi, India</dd></div>
         <div><dt>Studying at</dt><dd>BIT Mesra</dd></div>
-        <div><dt>Interested in</dt><dd>Applied machine learning</dd></div>
+        <div><dt>Interested in</dt><dd>Data analytics and business intelligence</dd></div>
       </dl>
     </div>
   </section>
@@ -81,16 +81,16 @@ tools = [<span>"Python"</span>, <span>"SQL"</span>]</code></pre>
     <div class="section-heading reveal"><h2>Skills</h2></div>
     <div class="skills-grid">
       <div class="card skill-group reveal">
-        <h3>Data &amp; analysis</h3>
-        <ul class="tags"><li>Python</li><li>SQL</li><li>Pandas</li><li>NumPy</li><li>MySQL</li></ul>
+        <h3>SQL &amp; data analysis</h3>
+        <ul class="tags"><li>SQL joins, CTEs &amp; aggregations</li><li>MySQL</li><li>SQLite</li><li>Data cleaning</li><li>Exploratory data analysis</li><li>Data validation</li></ul>
       </div>
       <div class="card skill-group reveal">
-        <h3>Machine learning</h3>
-        <ul class="tags"><li>Scikit-learn</li><li>XGBoost</li><li>TensorFlow</li><li>OpenCV</li><li>SHAP</li></ul>
+        <h3>BI &amp; visualization</h3>
+        <ul class="tags"><li>Power BI</li><li>DAX</li><li>KPI reporting</li><li>Dashboard design</li><li>Matplotlib</li><li>Seaborn</li></ul>
       </div>
       <div class="card skill-group reveal">
-        <h3>Applications &amp; tooling</h3>
-        <ul class="tags"><li>Streamlit</li><li>FastAPI</li><li>LangChain</li><li>LangGraph</li><li>Qdrant</li><li>Git</li><li>Docker</li><li>CI/CD</li></ul>
+        <h3>Python &amp; tools</h3>
+        <ul class="tags"><li>Python</li><li>pandas</li><li>NumPy</li><li>Jupyter Notebook</li><li>Streamlit</li><li>Git &amp; GitHub</li></ul>
       </div>
     </div>
   </section>
@@ -98,6 +98,38 @@ tools = [<span>"Python"</span>, <span>"SQL"</span>]</code></pre>
   <section id="projects" class="section">
     <div class="section-heading reveal"><h2>Selected projects</h2></div>
     <div class="project-list">
+      <article class="card project reveal">
+        <div class="project-copy">
+          <p class="eyebrow">Healthcare analytics</p>
+          <h3>Hospital Operations Dashboard</h3>
+          <p>Used SQL and Python to summarize 46,228 emergency visits and 15,396 admissions across 25 months of Pivotalstats synthetic data. Reconciled monthly volumes to the source and built a year filter for exploring wait times, ER stays over four hours, and inpatient length of stay.</p>
+          <p class="stack">SQL (SQLite) · Python · JavaScript · GitHub Pages</p>
+          <div class="actions">
+            <a class="button primary" href="https://bishnu0001.github.io/hospital-operations-dashboard/" aria-label="Live demo of Hospital Operations Dashboard">Live demo</a>
+            <a class="button" href="https://github.com/Bishnu0001/hospital-operations-dashboard" aria-label="Source code for Hospital Operations Dashboard">Source code</a>
+          </div>
+        </div>
+        <div class="project-visual vision">
+          <p class="pipeline-title">Hospital operations KPIs</p>
+          <ul class="pipeline"><li>Emergency visit and admission volumes</li><li>Time to first assessment</li><li>Share of ER stays over four hours</li><li>Average inpatient length of stay</li></ul>
+        </div>
+      </article>
+      <article class="card project reveal">
+        <div class="project-copy">
+          <p class="eyebrow">Business intelligence</p>
+          <h3>Restaurant Analytics Dashboard</h3>
+          <p>Summarized 200,000 restaurant orders by month and status. Published an interactive dashboard with year and order-status filters for exploring order volume, order value, and delivery performance.</p>
+          <p class="stack">Power BI · DAX · Python · JavaScript · GitHub Pages</p>
+          <div class="actions">
+            <a class="button primary" href="https://bishnu0001.github.io/restaurant-analytics-demo/" aria-label="Live demo of Restaurant Analytics Dashboard">Live demo</a>
+            <a class="button" href="https://github.com/Bishnu0001/restaurant-analytics-demo" aria-label="Source code for Restaurant Analytics Dashboard">Source code</a>
+          </div>
+        </div>
+        <div class="project-visual credit">
+          <p class="pipeline-title">Restaurant operations KPIs</p>
+          <ul class="pipeline"><li>Monthly order volume</li><li>Order value by status</li><li>Average delivery time</li><li>Share of late deliveries</li></ul>
+        </div>
+      </article>
       <article class="card project reveal">
         <div class="project-copy">
           <p class="eyebrow">Computer vision · July 2026</p>

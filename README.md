@@ -1,6 +1,6 @@
 # Bishnu Kumar | Portfolio
 
-A Streamlit portfolio featuring Bishnu Kumar’s data science projects, research, education, and contact information.
+A Streamlit portfolio featuring Bishnu Kumar’s data analytics and machine learning projects, research, education, and contact information.
 
 ## Run locally
 
