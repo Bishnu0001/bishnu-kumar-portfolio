@@ -30,7 +30,41 @@ html, [data-testid="stMain"] { scroll-behavior: smooth; }
 .topbar { border-bottom: 1px solid var(--edge); padding: 0 0 .9rem; }
 .topbar a { text-decoration: none; }
 .topbar .wordmark { display: inline-flex; align-items: center; gap: .65rem; color: var(--text); font-weight: 750; }
-.monogram { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: .58rem; border: 1px solid #4d8e8b; color: var(--accent); background: #142c37; font-size: .86rem; letter-spacing: -.04em; }
+.monogram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .32rem;
+  flex: none;
+  width: 2.65rem;
+  height: 2.25rem;
+  border-radius: .45rem;
+  color: #0a252b;
+  background: var(--accent);
+  font-size: .82rem;
+  font-weight: 800;
+  letter-spacing: -.04em;
+  line-height: 1;
+}
+.monogram-bars {
+  width: 2px;
+  height: 5px;
+  margin: 4px 8px 0 0;
+  border-radius: 1px 1px 0 0;
+  background: currentColor;
+  position: relative;
+}
+.monogram-bars::before, .monogram-bars::after {
+  position: absolute;
+  bottom: 0;
+  width: 2px;
+  border-radius: 1px 1px 0 0;
+  background: currentColor;
+  content: "";
+}
+.monogram-bars::before { left: 4px; height: 7px; }
+.monogram-bars::after { left: 8px; height: 9px;
+}
 .navlinks, .actions, .social, .contact-links { display: flex; flex-wrap: wrap; gap: .65rem 1rem; align-items: center; }
 .topbar .navlinks a { color: var(--muted); font-size: .9rem; transition: color .2s ease; }
 .topbar .navlinks a:hover, .topbar .navlinks a:focus-visible { color: var(--accent); }
